@@ -307,7 +307,8 @@ USE_TZ = True
 
 
 
-SECRET_KEY = os.environ.get("SECRET_KEY")
+# SECRET_KEY = os.environ.get("SECRET_KEY")
+SECRET_KEY = os.environ.get("SECRET_KEY", "dev-only-key")
 DEBUG = os.environ.get("DEBUG", "False").lower() == "true"
 
 STATIC_URL = '/static/'
